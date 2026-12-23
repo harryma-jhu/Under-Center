@@ -15,7 +15,7 @@ Open `index.html` in a browser. There is nothing to install or build.
 - **Run plays:** inside zone, outside zone, power, halfback draw, zone read, quarterback draw and quarterback sneak
 - **Defenses:** Cover 0, 1, 2, 3, 4 and 6, Tampa 2 and 2-Man, with blitzes, press corners and pre-snap disguises
 - **Helmet view:** the quarterback's eye height, a narrow field of view and a facemask
-- **Review:** an overhead replay, a catch-chance timeline for each receiver and a decision score
+- **Review:** a 2D overhead replay, a 3D replay with a free camera, a catch-chance timeline for each receiver and a decision score
 - **Report:** results by coverage, saved in the browser
 
 ## Controls
@@ -30,6 +30,8 @@ Open `index.html` in a browser. There is nothing to install or build.
 | Run, or keep on a zone read | R | Run, Keep |
 | Go down safely | Space | Go down |
 | Throw it away | T | Away |
+
+In the 3D replay, drag to look, use W, A, S and D to fly, E and Q to go up and down, and the scroll wheel or a pinch to move in and out. Space pauses.
 
 ## Code
 
