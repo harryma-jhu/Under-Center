@@ -1,4 +1,4 @@
-# Shellbreaker
+# Under Center
 
 A quarterback training game that runs in the browser. Pick a play, choose the defense, take the snap from behind the line, then see when each receiver was open.
 
