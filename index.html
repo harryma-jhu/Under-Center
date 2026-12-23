@@ -265,7 +265,7 @@ function step(S,dt,mx=0,my=0){
    else if(S.ph=='scr'){const l=min(.6,hypot(d.x-q.x,d.y-q.y)/14);steer(d,q.x+q.vx*l,q.y+q.vy*l,5.9,dt);if(hypot(d.x-q.x,d.y-q.y)<.9){down(S);return}}
    else if(S.ph=='live'){steer(d,q.x,q.y,(o?5.6:6.6)*(q2(d)),dt);if(hypot(d.x-q.x,d.y-q.y)<.85){S.ph='done';S.out={k:'sack',y:q.y};return}}
    continue}
-  if(S.ph=='run'){const c=S.rec[S.car],l=min(.5,hypot(d.x-c.x,d.y-c.y)/14);if(t>S.tc+.12)steer(d,c.x+c.vx*l,c.y+c.vy*l,8.8,dt);continue}
+  if(S.ph=='run'){const c=S.rec[S.car],l=min(.5,hypot(d.x-c.x,d.y-c.y)/14);if(t>S.tc+.12){const tx=c.x+c.vx*l,ty=c.y+c.vy*l,m=hypot(tx-d.x,ty-d.y)||1;steer(d,tx+(tx-d.x)/m*2,ty+(ty-d.y)/m*2,8.8,dt)}continue} // aim past the runner so they do not ease off before the tackle
   if(S.ph=='scr'){const ds=hypot(d.x-q.x,d.y-q.y);if(ds<.9){down(S);return}
    if(t>S.ts+(d.j.k=='m'?1.05:d.j.k=='d'?.75:.6)*(S.spy?.45:1)){const l=min(.8,ds/14);steer(d,q.x+q.vx*l,q.y+q.vy*l,7.3,dt);continue}}
   if(S.ph=='live'&&S.spy==d.id){const ds=hypot(d.x-q.x,d.y-q.y),l=min(.6,ds/14);if(ds<.9){S.ph='done';S.out={k:'sack',y:q.y};return}steer(d,q.x+q.vx*l,q.y+q.vy*l,7.2,dt);continue}
